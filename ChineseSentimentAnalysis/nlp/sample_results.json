@@ -1,0 +1,164 @@
+{
+  "text": "这部电影特效很震撼，整体故事也比较感人，我很喜欢。",
+  "lexicon_sentiment": {
+    "text": "这部电影特效很震撼，整体故事也比较感人，我很喜欢。",
+    "tokens": [
+      "这部",
+      "电影",
+      "特效",
+      "很",
+      "震撼",
+      "整体",
+      "故事",
+      "也",
+      "比较",
+      "感人",
+      "我",
+      "很",
+      "喜欢"
+    ],
+    "filtered_tokens": [
+      "这部",
+      "电影",
+      "特效",
+      "震撼",
+      "整体",
+      "故事",
+      "感人",
+      "喜欢"
+    ],
+    "keywords": [
+      {
+        "word": "这部",
+        "count": 1
+      },
+      {
+        "word": "电影",
+        "count": 1
+      },
+      {
+        "word": "特效",
+        "count": 1
+      },
+      {
+        "word": "震撼",
+        "count": 1
+      },
+      {
+        "word": "整体",
+        "count": 1
+      },
+      {
+        "word": "故事",
+        "count": 1
+      },
+      {
+        "word": "感人",
+        "count": 1
+      },
+      {
+        "word": "喜欢",
+        "count": 1
+      }
+    ],
+    "word_scores": [
+      {
+        "word": "这部",
+        "index": 0,
+        "base_score": 0.678896105868,
+        "degree_words": [],
+        "degree_multiplier": 1.0,
+        "negation_words": [],
+        "negation_count": 0,
+        "negated": false,
+        "final_score": 0.678896105868
+      },
+      {
+        "word": "电影",
+        "index": 1,
+        "base_score": 0.552748484435,
+        "degree_words": [],
+        "degree_multiplier": 1.0,
+        "negation_words": [],
+        "negation_count": 0,
+        "negated": false,
+        "final_score": 0.552748484435
+      },
+      {
+        "word": "特效",
+        "index": 2,
+        "base_score": 1.09118749795,
+        "degree_words": [],
+        "degree_multiplier": 1.0,
+        "negation_words": [],
+        "negation_count": 0,
+        "negated": false,
+        "final_score": 1.09118749795
+      },
+      {
+        "word": "震撼",
+        "index": 3,
+        "base_score": 1.98207088209,
+        "degree_words": [],
+        "degree_multiplier": 1.0,
+        "negation_words": [],
+        "negation_count": 0,
+        "negated": false,
+        "final_score": 1.98207088209
+      },
+      {
+        "word": "整体",
+        "index": 4,
+        "base_score": 1.96325467361,
+        "degree_words": [],
+        "degree_multiplier": 1.0,
+        "negation_words": [],
+        "negation_count": 0,
+        "negated": false,
+        "final_score": 1.96325467361
+      },
+      {
+        "word": "故事",
+        "index": 5,
+        "base_score": 0.790106038008,
+        "degree_words": [],
+        "degree_multiplier": 1.0,
+        "negation_words": [],
+        "negation_count": 0,
+        "negated": false,
+        "final_score": 0.790106038008
+      },
+      {
+        "word": "感人",
+        "index": 6,
+        "base_score": -0.529524470805,
+        "degree_words": [],
+        "degree_multiplier": 1.0,
+        "negation_words": [],
+        "negation_count": 0,
+        "negated": false,
+        "final_score": -0.529524470805
+      },
+      {
+        "word": "喜欢",
+        "index": 7,
+        "base_score": 2.3566957262,
+        "degree_words": [],
+        "degree_multiplier": 1.0,
+        "negation_words": [],
+        "negation_count": 0,
+        "negated": false,
+        "final_score": 2.3566957262
+      }
+    ],
+    "sentiment_word_count": 8,
+    "sentence_score": 8.885434937355999,
+    "label": "positive"
+  },
+  "bert_sentiment": {
+    "label_index": 1,
+    "label": "positive",
+    "negative_probability": 0.32041749358177185,
+    "positive_probability": 0.6795824766159058
+  }
+}
